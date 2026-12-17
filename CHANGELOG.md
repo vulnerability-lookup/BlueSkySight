@@ -1,5 +1,17 @@
 # Changelog
 
+## Release 1.3.0 (2026-12-17)
+
+### Changes
+
+- Dropped support for Python 3.10. Python 3.11 or later is now required.
+- Raised minimum dependency versions: `websockets>=14.4`, `cbor2>=6.3.0`,
+  `zstandard>=0.26.0` and `valkey>=6.2.0`.
+- Updated all locked dependencies, fixing the known vulnerabilities reported
+  against the previous lock file.
+- Bumped the `pip-audit` pre-commit hook to v2.10.1.
+
+
 ## Release 1.2.0 (2026-04-29)
 
 ### New
